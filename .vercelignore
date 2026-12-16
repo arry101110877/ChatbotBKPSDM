@@ -1,0 +1,8 @@
+# Jangan sertakan dokumen sumber internal ke deployment Vercel
+knowledge-base/internal/
+knowledge-base/internal/**
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+tests/
